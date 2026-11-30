@@ -3,6 +3,8 @@
 A responsive, real-time cryptocurrency tracking dashboard built with **React.js** that fetches live market data and historical price charts using the **CoinGecko API**.
 
 <img width="1435" height="795" alt="image" src="https://github.com/user-attachments/assets/06df56eb-f98a-40e1-88f0-0a73503b2d0b" />
+<img width="917" height="832" alt="image" src="https://github.com/user-attachments/assets/ae13d2a8-81e5-45a9-83ee-f6ba9433f856" />
+
 
 
 
